@@ -1,6 +1,6 @@
 Welcome to the Rethink Robotics Baxter Research Robot wiki!
 
-Use with SDK v0.6.2 or earlier 
+Documentation for SDK v0.6.2 or earlier 
 
 * **[[Overview|Baxter Overview]]**
    * [[Baxter Overview]]
